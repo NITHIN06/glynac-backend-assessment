@@ -1,0 +1,246 @@
+{
+  "customers": [
+  {
+    "customer_id": "CUST0001",
+    "first_name": "Aarav",
+    "last_name": "Sharma",
+    "email": "aarav.sharma@example.in",
+    "phone": "+91-9876543210",
+    "address": "Flat 4B, Green Park, New Delhi, Delhi 110016",
+    "date_of_birth": "1989-04-12",
+    "account_balance": 245075.50,
+    "created_at": "2025-01-03T09:14:22Z"
+  },
+  {
+    "customer_id": "CUST0002",
+    "first_name": "Diya",
+    "last_name": "Patel",
+    "email": "diya.patel@example.in",
+    "phone": "+91-9123456780",
+    "address": "17 Sunrise Society, Satellite, Ahmedabad, Gujarat 380015",
+    "date_of_birth": "1993-09-28",
+    "account_balance": 81220.00,
+    "created_at": "2025-01-07T13:20:49Z"
+  },
+  {
+    "customer_id": "CUST0003",
+    "first_name": "Vivaan",
+    "last_name": "Reddy",
+    "email": "vivaan.reddy@example.in",
+    "phone": "+91-9988776655",
+    "address": "Plot 22, Banjara Hills, Hyderabad, Telangana 500034",
+    "date_of_birth": "1985-11-03",
+    "account_balance": 1299000.00,
+    "created_at": "2025-01-11T08:05:16Z"
+  },
+  {
+    "customer_id": "CUST0004",
+    "first_name": "Ananya",
+    "last_name": "Iyer",
+    "email": "ananya.iyer@example.in",
+    "phone": "+91-9012345678",
+    "address": "No. 12, Mylapore, Chennai, Tamil Nadu 600004",
+    "date_of_birth": "1990-02-17",
+    "account_balance": 563040.00,
+    "created_at": "2025-01-14T17:43:02Z"
+  },
+  {
+    "customer_id": "CUST0005",
+    "first_name": "Aditya",
+    "last_name": "Singh",
+    "email": "aditya.singh@example.in",
+    "phone": "+91-9890011223",
+    "address": "45 Civil Lines, Jaipur, Rajasthan 302006",
+    "date_of_birth": "1979-07-21",
+    "account_balance": 32099.00,
+    "created_at": "2025-01-18T11:11:38Z"
+  },
+  {
+    "customer_id": "CUST0006",
+    "first_name": "Meera",
+    "last_name": "Nair",
+    "email": "meera.nair@example.in",
+    "phone": "+91-9765432101",
+    "address": "8 Palm Grove, Kochi, Kerala 682020",
+    "date_of_birth": "1996-12-09",
+    "account_balance": 218945.00,
+    "created_at": "2025-01-21T20:01:09Z"
+  },
+  {
+    "customer_id": "CUST0007",
+    "first_name": "Arjun",
+    "last_name": "Mehta",
+    "email": "arjun.mehta@example.in",
+    "phone": "+91-9345678901",
+    "address": "301 Orchid Residency, Andheri West, Mumbai, Maharashtra 400058",
+    "date_of_birth": "1988-06-30",
+    "account_balance": 742133.00,
+    "created_at": "2025-01-26T06:35:51Z"
+  },
+  {
+    "customer_id": "CUST0008",
+    "first_name": "Saanvi",
+    "last_name": "Kulkarni",
+    "email": "saanvi.kulkarni@example.in",
+    "phone": "+91-9456123789",
+    "address": "19 FC Road, Shivajinagar, Pune, Maharashtra 411005",
+    "date_of_birth": "1991-03-15",
+    "account_balance": 1505067.00,
+    "created_at": "2025-01-30T14:22:40Z"
+  },
+  {
+    "customer_id": "CUST0009",
+    "first_name": "Kabir",
+    "last_name": "Verma",
+    "email": "kabir.verma@example.in",
+    "phone": "+91-9876012345",
+    "address": "72 Hazratganj, Lucknow, Uttar Pradesh 226001",
+    "date_of_birth": "1982-10-26",
+    "account_balance": 98700.00,
+    "created_at": "2025-02-02T09:57:14Z"
+  },
+  {
+    "customer_id": "CUST0010",
+    "first_name": "Ishita",
+    "last_name": "Chatterjee",
+    "email": "ishita.chatterjee@example.in",
+    "phone": "+91-9034567812",
+    "address": "11 Ballygunge Place, Kolkata, West Bengal 700019",
+    "date_of_birth": "1994-05-19",
+    "account_balance": 452088.00,
+    "created_at": "2025-02-06T12:48:33Z"
+  },
+  {
+    "customer_id": "CUST0011",
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "email": "rohan.gupta@example.in",
+    "phone": "+91-9789054321",
+    "address": "56 MG Road, Bengaluru, Karnataka 560001",
+    "date_of_birth": "1987-01-08",
+    "account_balance": 633315.00,
+    "created_at": "2025-02-09T18:14:25Z"
+  },
+  {
+    "customer_id": "CUST0012",
+    "first_name": "Kavya",
+    "last_name": "Das",
+    "email": "kavya.das@example.in",
+    "phone": "+91-9654321870",
+    "address": "5 GS Road, Guwahati, Assam 781005",
+    "date_of_birth": "1998-08-02",
+    "account_balance": 12000.00,
+    "created_at": "2025-02-12T10:27:58Z"
+  },
+  {
+    "customer_id": "CUST0013",
+    "first_name": "Yash",
+    "last_name": "Agarwal",
+    "email": "yash.agarwal@example.in",
+    "phone": "+91-9922334455",
+    "address": "89 C-Scheme, Jaipur, Rajasthan 302001",
+    "date_of_birth": "1992-07-14",
+    "account_balance": 2500090.00,
+    "created_at": "2025-02-16T07:19:06Z"
+  },
+  {
+    "customer_id": "CUST0014",
+    "first_name": "Nisha",
+    "last_name": "Menon",
+    "email": "nisha.menon@example.in",
+    "phone": "+91-9811223344",
+    "address": "34 Kowdiar, Thiruvananthapuram, Kerala 695003",
+    "date_of_birth": "1986-12-24",
+    "account_balance": 311073.00,
+    "created_at": "2025-02-19T15:41:44Z"
+  },
+  {
+    "customer_id": "CUST0015",
+    "first_name": "Dev",
+    "last_name": "Bose",
+    "email": "dev.bose@example.in",
+    "phone": "+91-9744556677",
+    "address": "21 Alipore Road, Kolkata, West Bengal 700027",
+    "date_of_birth": "1975-09-11",
+    "account_balance": 79995.00,
+    "created_at": "2025-02-23T11:03:20Z"
+  },
+  {
+    "customer_id": "CUST0016",
+    "first_name": "Aditi",
+    "last_name": "Joshi",
+    "email": "aditi.joshi@example.in",
+    "phone": "+91-9367890123",
+    "address": "402 Lake View Apartments, Bhopal, Madhya Pradesh 462001",
+    "date_of_birth": "1999-04-29",
+    "account_balance": 1034012.00,
+    "created_at": "2025-02-27T19:55:03Z"
+  },
+  {
+    "customer_id": "CUST0017",
+    "first_name": "Reyansh",
+    "last_name": "Mishra",
+    "email": "reyansh.mishra@example.in",
+    "phone": "+91-9898981212",
+    "address": "9 Sector 18, Noida, Uttar Pradesh 201301",
+    "date_of_birth": "1983-03-07",
+    "account_balance": 275000.00,
+    "created_at": "2025-03-02T08:42:39Z"
+  },
+  {
+    "customer_id": "CUST0018",
+    "first_name": "Tara",
+    "last_name": "Saxena",
+    "email": "tara.saxena@example.in",
+    "phone": "+91-9612345078",
+    "address": "14 Indiranagar, Bengaluru, Karnataka 560038",
+    "date_of_birth": "1995-11-22",
+    "account_balance": 486527.00,
+    "created_at": "2025-03-05T14:31:17Z"
+  },
+  {
+    "customer_id": "CUST0019",
+    "first_name": "Siddharth",
+    "last_name": "Jain",
+    "email": "siddharth.jain@example.in",
+    "phone": "+91-9797973030",
+    "address": "101 Residency Road, Srinagar, Jammu and Kashmir 190001",
+    "date_of_birth": "1990-01-31",
+    "account_balance": 91050.00,
+    "created_at": "2025-03-08T09:02:28Z"
+  },
+  {
+    "customer_id": "CUST0020",
+    "first_name": "Priya",
+    "last_name": "Bhatia",
+    "email": "priya.bhatia@example.in",
+    "phone": "+91-9871234560",
+    "address": "66 Sector 17, Chandigarh, Chandigarh 160017",
+    "date_of_birth": "1984-06-18",
+    "account_balance": 674482.00,
+    "created_at": "2025-03-11T22:17:50Z"
+  },
+  {
+    "customer_id": "CUST0021",
+    "first_name": "Neel",
+    "last_name": "Pandey",
+    "email": "neel.pandey@example.in",
+    "phone": "+91-9423012456",
+    "address": "28 Gomti Nagar Extension, Lucknow, Uttar Pradesh 226010",
+    "date_of_birth": "1997-02-13",
+    "account_balance": 157566.00,
+    "created_at": "2025-03-14T12:06:41Z"
+  },
+  {
+    "customer_id": "CUST0022",
+    "first_name": "Shruti",
+    "last_name": "Kapoor",
+    "email": "shruti.kapoor@example.in",
+    "phone": "+91-9556677889",
+    "address": "3 Vastrapur, Ahmedabad, Gujarat 380054",
+    "date_of_birth": "1992-09-05",
+    "account_balance": 332114.00,
+    "created_at": "2025-03-18T16:44:13Z"
+  }
+]
+}
